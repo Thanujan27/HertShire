@@ -1,0 +1,33 @@
+@"
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables / secrets
+.env
+
+# Uploaded files
+uploads/
+
+# Large/private datasets
+Resume.csv
+data/Resume.csv
+
+# Generated output
+*.xlsx
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+"@ | Set-Content .gitignore
