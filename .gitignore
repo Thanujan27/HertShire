@@ -1,4 +1,3 @@
-@"
 # Python
 __pycache__/
 *.py[cod]
@@ -19,6 +18,9 @@ uploads/
 Resume.csv
 data/Resume.csv
 
+# Generated datasets
+data/cleaned_resumes.csv
+
 # Generated output
 *.xlsx
 *.log
@@ -30,4 +32,3 @@ data/Resume.csv
 # OS files
 .DS_Store
 Thumbs.db
-"@ | Set-Content .gitignore
